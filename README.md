@@ -1,3 +1,4 @@
+# https://drive.google.com/file/d/1W05rvb2tErAi1vMBO5gNnUhATwTEBSCO/view?usp=sharing
 # Household Disability Prevalence Analysis
 
 This project analyzes household disability prevalence rates per 100,000 population across Indian districts using `HH_Disability_District.csv`. The companion notebook `Disability_Prevalence_Analysis.ipynb` provides exploratory statistics highlighting rural-urban differences, gender disparities, state-level averages, and district outliers.
@@ -87,3 +88,4 @@ For questions or collaboration opportunities, feel free to reach out to the proj
 - `figures/residence_boxplot.png` – Boxplot comparing rural and urban disability prevalence.
 - `figures/top_states_bar.png` – Bar chart of the top ten states by average prevalence.
 - `figures/workflow_diagram.png` – Flowchart illustrating the AI development workflow.
+
